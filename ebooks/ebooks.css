@@ -107,6 +107,7 @@ main {
 
 #busca {
     flex: 1;
+    min-width: 0;
     border: none;
     outline: none;
     padding: 0 18px;
@@ -123,6 +124,7 @@ main {
     justify-content: center;
     align-items: center;
     color: var(--verde-escuro);
+    flex-shrink: 0;
 }
 
 .bg-dark-quaternary .icon {
